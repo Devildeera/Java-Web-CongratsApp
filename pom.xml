@@ -17,7 +17,6 @@
   </properties>
 
   <dependencies>
-    <!-- Add Servlet API if building servlets/JSPs (use javax.servlet-api for Tomcat 9 or earlier) -->
     <dependency>
       <groupId>jakarta.servlet</groupId>
       <artifactId>jakarta.servlet-api</artifactId>
